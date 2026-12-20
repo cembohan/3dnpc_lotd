@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interesting NPCs – Quest Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>Interesting NPCs <span>Quest Tracker</span></h1>
+    <div class="progress"><div class="bar"><i id="progBar"></i></div><span id="progText"></span></div>
+  </div>
+  <nav id="tabs">
+    <button data-tab="graph" class="on">Quest Map</button>
+    <button data-tab="next">Next Up <b id="nextCount"></b></button>
+    <button data-tab="museum">LoTD Museum <b id="museumCount"></b></button>
+  </nav>
+  <div class="tools">
+    <input id="search" type="search" placeholder="Search quest, NPC, place…">
+    <select id="filter"><option value="">All quests</option></select>
+    <label class="chk"><input type="checkbox" id="hideDone"> Hide completed</label>
+    <label class="chk"><input type="checkbox" id="lotdOnly"> Museum quests only</label>
+    <button id="menuBtn" title="Save / load progress">⋯</button>
+    <div id="menu" hidden>
+      <button id="exportBtn">Export progress (.json)</button>
+      <button id="importBtn">Import progress…</button>
+      <button id="resetBtn" class="danger">Reset all progress</button>
+      <input id="importFile" type="file" accept=".json,application/json" hidden>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="view-graph" class="view on">
+    <div id="cy"></div>
+    <div class="legend">
+      <span><i class="lg done"></i>Completed</span>
+      <span><i class="lg prog"></i>In progress</span>
+      <span><i class="lg avail"></i>Available now</span>
+      <span><i class="lg locked"></i>Locked</span>
+      <span><i class="lg edge"></i>Prerequisite</span>
+      <span><i class="lg chain"></i>Quest chain</span>
+      <button id="fitBtn">Fit</button>
+    </div>
+  </section>
+  <section id="view-next" class="view"><div id="nextList" class="list"></div></section>
+  <section id="view-museum" class="view"><div id="museumList" class="list"></div></section>
+
+  <aside id="panel" hidden>
+    <button id="closePanel" title="Close">×</button>
+    <div id="panelBody"></div>
+  </aside>
+</main>
+
+<script src="vendor/cytoscape.min.js"></script>
+<script src="vendor/dagre.min.js"></script>
+<script src="vendor/cytoscape-dagre.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

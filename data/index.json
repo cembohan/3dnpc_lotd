@@ -1,0 +1,3441 @@
+[
+ {
+  "category": "full-quests",
+  "name": "Forgotten Lore",
+  "name_links": [
+   {
+    "text": "Forgotten Lore",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/full-quests/forgotten-lore/"
+   }
+  ],
+  "id": [
+   "CWQQ2"
+  ],
+  "id_links": [],
+  "starter": [
+   "Olivia – Winterhold Arcanaeum"
+  ],
+  "starter_links": [
+   {
+    "text": "Olivia",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/winterhold/olivia/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/full-quests/forgotten-lore/",
+  "slug": "forgotten-lore"
+ },
+ {
+  "category": "full-quests",
+  "name": "The Radiant Dark",
+  "name_links": [
+   {
+    "text": "The Radiant Dark",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/full-quests/the-radiant-dark/"
+   }
+  ],
+  "id": [
+   "RDQuest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Corpulus – Winking Skeever"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "Forgotten Lore",
+   "Dragon Rising"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/full-quests/the-radiant-dark/",
+  "slug": "the-radiant-dark"
+ },
+ {
+  "category": "full-quests",
+  "name": "Honor’s Calling",
+  "name_links": [
+   {
+    "text": "Honor’s Calling",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/honors-calling/"
+   }
+  ],
+  "id": [
+   "Anumlaquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Courier"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "Listen to Anum-La ‘s conversation in Jorrvaskr"
+  ],
+  "prerequisites_links": [
+   {
+    "text": "Anum-La",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/hjaalmarch/anum-la/"
+   }
+  ],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/honors-calling/",
+  "slug": "honors-calling"
+ },
+ {
+  "category": "full-quests",
+  "name": "The Children Fair",
+  "name_links": [
+   {
+    "text": "The Children Fair",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-children-fair/"
+   }
+  ],
+  "id": [
+   "Zoraquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Zora"
+  ],
+  "starter_links": [
+   {
+    "text": "Zora",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/whiterun/zora/"
+   }
+  ],
+  "prerequisites": [
+   "Be Outside of Riverwood",
+   "Be Inside an Inn",
+   "At least one location or quest based conversation with Zora"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-children-fair/",
+  "slug": "the-children-fair"
+ },
+ {
+  "category": "full-quests",
+  "name": "The Way to a Big Oaf’s Heart",
+  "name_links": [
+   {
+    "text": "The Way to a Big Oaf’s Heart",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-way-to-a-big-oafs-heart/"
+   }
+  ],
+  "id": [
+   "Horkerquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Callen – Nightgate Inn"
+  ],
+  "starter_links": [
+   {
+    "text": "Callen",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/the-pale/callen/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-way-to-a-big-oafs-heart/",
+  "slug": "the-way-to-a-big-oafs-heart"
+ },
+ {
+  "category": "full-quests",
+  "name": "The Loudest Whisper",
+  "name_links": [
+   {
+    "text": "The Loudest Whisper",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-loudest-whisper/"
+   }
+  ],
+  "id": [
+   "DialogueJasparGaerston"
+  ],
+  "id_links": [],
+  "starter": [
+   "Jaspar – Dawnstar"
+  ],
+  "starter_links": [
+   {
+    "text": "Jaspar",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/the-pale/jaspar-gaerston/"
+   }
+  ],
+  "prerequisites": [
+   "Read The Stone Hand in Morthal",
+   "Have Jaspar mention the Orc"
+  ],
+  "prerequisites_links": [
+   {
+    "text": "The Stone Hand",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/books/the-stone-hand/"
+   }
+  ],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-loudest-whisper/",
+  "slug": "the-loudest-whisper"
+ },
+ {
+  "category": "full-quests",
+  "name": "The Way of the Nine",
+  "name_links": [
+   {
+    "text": "The Way of the Nine",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-way-of-the-nine/"
+   }
+  ],
+  "id": [
+   "Svashniquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "S’vashni – PeakshadeTower"
+  ],
+  "starter_links": [
+   {
+    "text": "S’vashni",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/falkreath/svashni/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-way-of-the-nine/",
+  "slug": "the-way-of-the-nine"
+ },
+ {
+  "category": "full-quests",
+  "name": "Birds of a Feather",
+  "name_links": [
+   {
+    "text": "Birds of a Feather",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/birds-of-a-feather/"
+   }
+  ],
+  "id": [
+   "hagquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Misha – The Bird’s Eye"
+  ],
+  "starter_links": [
+   {
+    "text": "Misha",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/haafingar/misha/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/birds-of-a-feather/",
+  "slug": "birds-of-a-feather"
+ },
+ {
+  "category": "full-quests",
+  "name": "To Warm Sands",
+  "name_links": [
+   {
+    "text": "To Warm Sands",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/to-warm-sands/"
+   }
+  ],
+  "id": [
+   "Kjoliquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Kjoli – Trees Southeast of Shor’s Stone"
+  ],
+  "starter_links": [
+   {
+    "text": "Kjoli",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/the-rift/kjoli/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/to-warm-sands/",
+  "slug": "to-warm-sands"
+ },
+ {
+  "category": "full-quests",
+  "name": "Brother and Keeper",
+  "name_links": [
+   {
+    "text": "Brother and Keeper",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/brother-and-keeper/"
+   }
+  ],
+  "id": [
+   "Raynesgriffithquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Raynes"
+  ],
+  "starter_links": [
+   {
+    "text": "Raynes",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/haafingar/raynes/"
+   }
+  ],
+  "prerequisites": [
+   "Spoken to Griffith"
+  ],
+  "prerequisites_links": [
+   {
+    "text": "Griffith",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/eastmarch/griffith/"
+   }
+  ],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/brother-and-keeper/",
+  "slug": "brother-and-keeper"
+ },
+ {
+  "category": "full-quests",
+  "name": "The Raven of Anvil",
+  "name_links": [
+   {
+    "text": "The Raven of Anvil",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-raven-of-anvil/"
+   }
+  ],
+  "id": [
+   "Asteriaquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Asteria – Old Hroldan"
+  ],
+  "starter_links": [
+   {
+    "text": "Asteria",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/the-reach/asteria/"
+   }
+  ],
+  "prerequisites": [
+   "Spoken to Orenius"
+  ],
+  "prerequisites_links": [
+   {
+    "text": "Orenius",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/haafingar/orenius/"
+   }
+  ],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-raven-of-anvil/",
+  "slug": "the-raven-of-anvil"
+ },
+ {
+  "category": "full-quests",
+  "name": "Bards, Beasts, and Beauties",
+  "name_links": [
+   {
+    "text": "Bards, Beasts, and Beauties",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/bards-beasts-and-beauties/"
+   }
+  ],
+  "id": [
+   "Amaleequest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Amalee – Temple of Dibella"
+  ],
+  "starter_links": [
+   {
+    "text": "Amalee",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/eastmarch/amalee/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/bards-beasts-and-beauties/",
+  "slug": "bards-beasts-and-beauties"
+ },
+ {
+  "category": "full-quests",
+  "name": "Pit Dogs",
+  "name_links": [
+   {
+    "text": "Pit Dogs",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/pit-dogs/"
+   }
+  ],
+  "id": [
+   "Gorrquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Zora/ Gorr"
+  ],
+  "starter_links": [
+   {
+    "text": "Gorr",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/whiterun/gorr/"
+   }
+  ],
+  "prerequisites": [
+   "Met Gorr in both Ivarstead and Markarth"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/pit-dogs/",
+  "slug": "pit-dogs"
+ },
+ {
+  "category": "full-quests",
+  "name": "Vigilance and Virtue",
+  "name_links": [
+   {
+    "text": "Vigilance and Virtue",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/vigilance-and-virtue/"
+   }
+  ],
+  "id": [
+   "Viranyaquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Viranya /Keerava"
+  ],
+  "starter_links": [
+   {
+    "text": "Viranya",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/the-pale/viranya/"
+   }
+  ],
+  "prerequisites": [
+   "Spoken to Among-the-Hist",
+   "Spoken to Rinori",
+   "Received Viranya’s Blessing in the Way of the Nine",
+   "No Followers in Party"
+  ],
+  "prerequisites_links": [
+   {
+    "text": "Among-the-Hist",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/the-rift/among-the-hist/"
+   },
+   {
+    "text": "Rinori",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/eastmarch/rinori/"
+   }
+  ],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/vigilance-and-virtue/",
+  "slug": "vigilance-and-virtue"
+ },
+ {
+  "category": "full-quests",
+  "name": "A Rose Without Thorns",
+  "name_links": [
+   {
+    "text": "A Rose Without Thorns",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/a-rose-without-thorns/"
+   }
+  ],
+  "id": [
+   "Erevanquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Hiram – Braidwood Inn"
+  ],
+  "starter_links": [
+   {
+    "text": "Hiram",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/quest-npcs/hiram/"
+   }
+  ],
+  "prerequisites": [
+   "Spoken to Erevan and then hit a trigger box in another city",
+   "A Blade in the Dark is not running"
+  ],
+  "prerequisites_links": [
+   {
+    "text": "Erevan",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/eastmarch/erevan/"
+   }
+  ],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/a-rose-without-thorns/",
+  "slug": "a-rose-without-thorns"
+ },
+ {
+  "category": "full-quests",
+  "name": "The Sleeping Giant",
+  "name_links": [
+   {
+    "text": "The Sleeping Giant",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-sleeping-giant/"
+   }
+  ],
+  "id": [
+   "Rumarinquest2"
+  ],
+  "id_links": [],
+  "starter": [
+   "Rumarin"
+  ],
+  "starter_links": [
+   {
+    "text": "Rumarin",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/winterhold/rumarin/"
+   }
+  ],
+  "prerequisites": [
+   "Be outside Riverwood or Riften",
+   "Spoken to Fjona",
+   "Assisted Valdr at Moss Mother Cavern",
+   "No Other Followers in Party",
+   "Blood of Kings Complete or Unstarted"
+  ],
+  "prerequisites_links": [
+   {
+    "text": "Fjona",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/falkreath/fjona/"
+   }
+  ],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-sleeping-giant/",
+  "slug": "the-sleeping-giant"
+ },
+ {
+  "category": "full-quests",
+  "name": "The Teleportation Machine",
+  "name_links": [
+   {
+    "text": "The Teleportation Machine",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-teleportation-machine/"
+   }
+  ],
+  "id": [
+   "Aldiquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Kleppr – Silver-Blood Inn"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "Spoken to Spoiler NPC"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-teleportation-machine/",
+  "slug": "the-teleportation-machine"
+ },
+ {
+  "category": "full-quests",
+  "name": "Stolen Property",
+  "name_links": [
+   {
+    "text": "Stolen Property",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/stolen-property/"
+   }
+  ],
+  "id": [
+   "Warrensquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Beggar – Markarth Warrens"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "The Forsworn Conspiracy"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/stolen-property/",
+  "slug": "stolen-property"
+ },
+ {
+  "category": "full-quests",
+  "name": "Idle Dreams",
+  "name_links": [
+   {
+    "text": "Idle Dreams",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/idle-dreams/"
+   }
+  ],
+  "id": [
+   "FicusDialogue/ AmicusDialogue"
+  ],
+  "id_links": [],
+  "starter": [
+   "Amicus – Haelga’s Bunkhouse"
+  ],
+  "starter_links": [
+   {
+    "text": "Amicus",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/the-rift/amicus/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/idle-dreams/",
+  "slug": "idle-dreams"
+ },
+ {
+  "category": "full-quests",
+  "name": "The Gales of Guilt",
+  "name_links": [
+   {
+    "text": "The Gales of Guilt",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-gales-of-guilt/"
+   }
+  ],
+  "id": [
+   "Herranquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Herran – Winterhold Frozen Hearth"
+  ],
+  "starter_links": [
+   {
+    "text": "Herran",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/quest-npcs/herran/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-gales-of-guilt/",
+  "slug": "the-gales-of-guilt"
+ },
+ {
+  "category": "full-quests",
+  "name": "The Immortal Coil",
+  "name_links": [
+   {
+    "text": "The Immortal Coil",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-immortal-coil/"
+   }
+  ],
+  "id": [
+   "Arilwaenquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Anonymous Note – Solitude Temple of the Divines Talos Altar"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-immortal-coil/",
+  "slug": "the-immortal-coil"
+ },
+ {
+  "category": "full-quests",
+  "name": "The Aldmeri Prisoner",
+  "name_links": [
+   {
+    "text": "The Aldmeri Prisoner",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-aldmeri-prisoner/"
+   }
+  ],
+  "id": [
+   "DialogueNair, DJGQuest, DJGQuest2"
+  ],
+  "id_links": [],
+  "starter": [
+   "Daenlyn Oakhollow"
+  ],
+  "starter_links": [
+   {
+    "text": "Daenlyn Oakhollow",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/falkreath/daenlyn-oakhollow/"
+   }
+  ],
+  "prerequisites": [
+   "Honor’s Calling",
+   "Brother and Keeper"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-aldmeri-prisoner/",
+  "slug": "the-aldmeri-prisoner"
+ },
+ {
+  "category": "full-quests",
+  "name": "A Debt of Blood",
+  "name_links": [
+   {
+    "text": "A Debt of Blood",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/a-debt-of-blood/"
+   }
+  ],
+  "id": [
+   "DialogueNair, DJGQuest, DJGQuest2"
+  ],
+  "id_links": [],
+  "starter": [
+   "None"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "The Aldmeri Prisoner"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/a-debt-of-blood/",
+  "slug": "a-debt-of-blood"
+ },
+ {
+  "category": "full-quests",
+  "name": "As You Like It",
+  "name_links": [
+   {
+    "text": "As You Like It",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/as-you-like-it/"
+   }
+  ],
+  "id": [
+   "DialogueNair, DJGQuest, DJGQuest2"
+  ],
+  "id_links": [],
+  "starter": [
+   "None"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "A Debt of Blood"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/as-you-like-it/",
+  "slug": "as-you-like-it"
+ },
+ {
+  "category": "miscellaneous-quests",
+  "name": "Mogo’s Mead",
+  "name_links": [
+   {
+    "text": "Mogo’s Mead",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/mogos-mead/"
+   }
+  ],
+  "id": [
+   "Beatricequest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Beatrice – Camp North of Druadach Redoubt"
+  ],
+  "starter_links": [
+   {
+    "text": "Beatrice",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/the-reach/beatrice/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/mogos-mead/",
+  "slug": "mogos-mead"
+ },
+ {
+  "category": "miscellaneous-quests",
+  "name": "The Elven Sword",
+  "name_links": [
+   {
+    "text": "The Elven Sword",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/the-elven-sword/"
+   }
+  ],
+  "id": [
+   "Vartheimquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Pelgurt – Candlehearth Hall"
+  ],
+  "starter_links": [
+   {
+    "text": "Pelgurt",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/quest-npcs/pelgurt/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/the-elven-sword/",
+  "slug": "the-elven-sword"
+ },
+ {
+  "category": "miscellaneous-quests",
+  "name": "Relic’s Revival",
+  "name_links": [
+   {
+    "text": "Relic’s Revival",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/relics-revival/"
+   }
+  ],
+  "id": [
+   "DialogueTheRelic"
+  ],
+  "id_links": [],
+  "starter": [
+   "Relic – Blackreach War Quarters"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/relics-revival/",
+  "slug": "relics-revival"
+ },
+ {
+  "category": "miscellaneous-quests",
+  "name": "The Paper Mirror",
+  "name_links": [
+   {
+    "text": "The Paper Mirror",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/the-paper-mirror/"
+   }
+  ],
+  "id": [
+   "Bookquest3dnpc"
+  ],
+  "id_links": [],
+  "starter": [
+   "Book – Anise’s Cabin Cellar"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/the-paper-mirror/",
+  "slug": "the-paper-mirror"
+ },
+ {
+  "category": "miscellaneous-quests",
+  "name": "The Law Always Wins",
+  "name_links": [
+   {
+    "text": "The Law Always Wins",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/the-law-always-wins/"
+   }
+  ],
+  "id": [
+   "DialogueRaynes"
+  ],
+  "id_links": [],
+  "starter": [
+   "Raynes – Lost Echo Cave"
+  ],
+  "starter_links": [
+   {
+    "text": "Raynes",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/haafingar/raynes/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/the-law-always-wins/",
+  "slug": "the-law-always-wins"
+ },
+ {
+  "category": "miscellaneous-quests",
+  "name": "The Carver and The Collector",
+  "name_links": [],
+  "id": [
+   "DialogueYtharil"
+  ],
+  "id_links": [],
+  "starter": [
+   "Ytharil – Barrow Near Dushnikh Yal and Reachwind Eyrie"
+  ],
+  "starter_links": [
+   {
+    "text": "Ytharil",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/the-reach/ytharil/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": null,
+  "slug": null
+ },
+ {
+  "category": "miscellaneous-quests",
+  "name": "The Conspiracy of the 7000 Steps",
+  "name_links": [
+   {
+    "text": "The Conspiracy of the 7000 Steps",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/the-conspiracy-of-the-7000-steps/"
+   }
+  ],
+  "id": [
+   "DialogueDarrakki"
+  ],
+  "id_links": [],
+  "starter": [
+   "Dar’rakki – Ivarstead"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/the-conspiracy-of-the-7000-steps/",
+  "slug": "the-conspiracy-of-the-7000-steps"
+ },
+ {
+  "category": "miscellaneous-quests",
+  "name": "Hunter’s Quarry",
+  "name_links": [
+   {
+    "text": "Hunter’s Quarry",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/hunters-quarry/"
+   }
+  ],
+  "id": [
+   "DialogueBrakh"
+  ],
+  "id_links": [],
+  "starter": [
+   "Keerava – Bee and Barb"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "Spoken to Brakh at Hunter’s Rest and Shrine of Boethiah"
+  ],
+  "prerequisites_links": [
+   {
+    "text": "Brakh",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/falkreath/brakh/"
+   }
+  ],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/hunters-quarry/",
+  "slug": "hunters-quarry"
+ },
+ {
+  "category": "miscellaneous-quests",
+  "name": "A Spell for Rumarin",
+  "name_links": [
+   {
+    "text": "A Spell for Rumarin",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/a-spell-for-rumarin/"
+   },
+   {
+    "text": "Spell for Rumarin",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/a-spell-for-rumarin/"
+   }
+  ],
+  "id": [
+   "Rumarinquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Rumarin – Yorgrim’s Overlook"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "Be at an inn",
+   "Mages Guild Questline",
+   "One quest or location specific conversation with Rumarin",
+   "Forgotten Lore"
+  ],
+  "prerequisites_links": [
+   {
+    "text": "Forgotten Lore",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/full-quests/forgotten-lore/"
+   }
+  ],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/a-spell-for-rumarin/",
+  "slug": "a-spell-for-rumarin"
+ },
+ {
+  "category": "miscellaneous-quests",
+  "name": "Bite the Hand That Feeds You",
+  "name_links": [
+   {
+    "text": "Bite the Hand That Feeds You",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/bite-the-hand-that-feeds-you/"
+   }
+  ],
+  "id": [
+   "Lurgokquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Anum-La – Riften"
+  ],
+  "starter_links": [
+   {
+    "text": "Anum-La",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/hjaalmarch/anum-la/"
+   }
+  ],
+  "prerequisites": [
+   "Spoken to Anum-La at the end of Blood of Kings",
+   "The Cursed Tribe"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/bite-the-hand-that-feeds-you/",
+  "slug": "bite-the-hand-that-feeds-you"
+ },
+ {
+  "category": "miscellaneous-quests",
+  "name": "Azzarian’s Gold",
+  "name_links": [
+   {
+    "text": "Azzarian’s Gold",
+    "url": "https://3dnpc.com/wiki/azzarians-gold/"
+   },
+   {
+    "text": "Azzarian’s Gold",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/azzarians-gold/"
+   }
+  ],
+  "id": [
+   "DialogueAzzarian"
+  ],
+  "id_links": [],
+  "starter": [
+   "Azzarian – Windhelm New Gnisis Cornerclub"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/azzarians-gold/",
+  "slug": "azzarians-gold"
+ },
+ {
+  "category": "miscellaneous-quests",
+  "name": "Thrice-Bitten, Once Shy",
+  "name_links": [
+   {
+    "text": "Thrice-Bitten, Once Shy",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/thrice-bitten-once-shy/"
+   }
+  ],
+  "id": [
+   "DialogueThriceBitten"
+  ],
+  "id_links": [],
+  "starter": [
+   "Thrice-Bitten – Falkreath Grave Concoctions"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/thrice-bitten-once-shy/",
+  "slug": "thrice-bitten-once-shy"
+ },
+ {
+  "category": "miscellaneous-quests",
+  "name": "Robber’s Refuge",
+  "name_links": [
+   {
+    "text": "Robber’s Refuge",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/robbers-refuge/"
+   }
+  ],
+  "id": [
+   "RobbersRefuge3DNPC"
+  ],
+  "id_links": [],
+  "starter": [
+   "Robber’s Refuge"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "Darkened Steel Questline – Deathbroker"
+  ],
+  "prerequisites_links": [
+   {
+    "text": "Darkened Steel",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/darkened-steel/"
+   },
+   {
+    "text": "Deathbroker",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/darkened-steel/a-daedra-in-the-dark/cat-and-mouse/deathbroker/"
+   }
+  ],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/robbers-refuge/",
+  "slug": "robbers-refuge"
+ },
+ {
+  "category": "miscellaneous-quests",
+  "name": "Spell it Out For Me",
+  "name_links": [],
+  "id": [
+   "CassockQuest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Cassock – Solitude Winking Skeever"
+  ],
+  "starter_links": [
+   {
+    "text": "Cassock",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/haafingar/cassock/"
+   }
+  ],
+  "prerequisites": [
+   "Spoken to Fironet"
+  ],
+  "prerequisites_links": [
+   {
+    "text": "Fironet",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/haafingar/fironet/"
+   }
+  ],
+  "url": null,
+  "slug": null
+ },
+ {
+  "category": "miscellaneous-quests",
+  "name": "Black Robes",
+  "name_links": [
+   {
+    "text": "Black Robes",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/black-robes/"
+   }
+  ],
+  "id": [
+   "BlackRobesQuest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Anum-La – Riften"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "Bite the Hand that Feeds You"
+  ],
+  "prerequisites_links": [
+   {
+    "text": "Bite the Hand that Feeds You",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/bite-the-hand-that-feeds-you/"
+   }
+  ],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/black-robes/",
+  "slug": "black-robes"
+ },
+ {
+  "category": "miscellaneous-quests",
+  "name": "The Milk-Drinker",
+  "name_links": [],
+  "id": [
+   "DialogueJilkmar"
+  ],
+  "id_links": [],
+  "starter": [
+   "Jilkmar – Robber’s Refuge"
+  ],
+  "starter_links": [
+   {
+    "text": "Jilkmar",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/robbers-refuge/jilkmar/"
+   }
+  ],
+  "prerequisites": [
+   "Supplied Food Stocks to Robber’s Refuge",
+   "Day is Middas"
+  ],
+  "prerequisites_links": [],
+  "url": null,
+  "slug": null
+ },
+ {
+  "category": "miscellaneous-quests",
+  "name": "A Crabber’s Wife",
+  "name_links": [
+   {
+    "text": "A Crabber’s Wife",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/a-crabbers-wife/"
+   }
+  ],
+  "id": [
+   "Jurykquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Juryk – Crabber’s Shanty"
+  ],
+  "starter_links": [
+   {
+    "text": "Juryk",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/hjaalmarch/juryk/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/a-crabbers-wife/",
+  "slug": "a-crabbers-wife"
+ },
+ {
+  "category": "miscellaneous-quests",
+  "name": "The House on the Hill",
+  "name_links": [],
+  "id": [
+   "HWSQuest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Bilbus – Robber’s Refuge"
+  ],
+  "starter_links": [
+   {
+    "text": "Bilbus",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/robbers-refuge/bilbus/"
+   }
+  ],
+  "prerequisites": [
+   "Supplied Food Stocks to Robber’s Refuge",
+   "Day is Turdas"
+  ],
+  "prerequisites_links": [],
+  "url": null,
+  "slug": null
+ },
+ {
+  "category": "miscellaneous-quests",
+  "name": "Tailor Made / A Good Fit",
+  "name_links": [
+   {
+    "text": "Tailor Made / A Good Fit",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/tailor-made-a-good-fit/"
+   }
+  ],
+  "id": [
+   "Skjelquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Skjel – Lost Prospect Mine"
+  ],
+  "starter_links": [
+   {
+    "text": "Skjel",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/the-rift/skjel/"
+   }
+  ],
+  "prerequisites": [
+   "Recruit Skjel as follower and speak to him"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/tailor-made-a-good-fit/",
+  "slug": "tailor-made-a-good-fit"
+ },
+ {
+  "category": "miscellaneous-quests",
+  "name": "Fenced In",
+  "name_links": [
+   {
+    "text": "Fenced In",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/Fenced-In/"
+   }
+  ],
+  "id": [
+   "Morndasargonianquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Morndas"
+  ],
+  "starter_links": [
+   {
+    "text": "Morndas",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/haafingar/morndas/"
+   }
+  ],
+  "prerequisites": [
+   "Bite the Hand that Feeds You"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/Fenced-In/",
+  "slug": "fenced-in"
+ },
+ {
+  "category": "miscellaneous-quests",
+  "name": "A Thousand Words",
+  "name_links": [
+   {
+    "text": "A Thousand Words",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/a-thousand-words/"
+   }
+  ],
+  "id": [
+   "Paintingquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Halcar – Solitude Radiant Raiment"
+  ],
+  "starter_links": [
+   {
+    "text": "Halcar",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/haafingar/halcar/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/a-thousand-words/",
+  "slug": "a-thousand-words"
+ },
+ {
+  "category": "miscellaneous-quests",
+  "name": "Children of the Dust",
+  "name_links": [
+   {
+    "text": "Children of the Dust",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/children-of-the-dust/"
+   }
+  ],
+  "id": [
+   "Arielequest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Ariele – Ariele’s Cabin"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/children-of-the-dust/",
+  "slug": "children-of-the-dust"
+ },
+ {
+  "category": "miscellaneous-quests",
+  "name": "Transformation",
+  "name_links": [
+   {
+    "text": "Transformation",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/transformation/"
+   }
+  ],
+  "id": [
+   "Terynnequest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Terynne – Windhelm Palace of the Kings"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "Wuunferth must be away or sleeping"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/transformation/",
+  "slug": "transformation"
+ },
+ {
+  "category": "miscellaneous-quests",
+  "name": "The Curse",
+  "name_links": [
+   {
+    "text": "The Curse",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/the-curse/"
+   }
+  ],
+  "id": [
+   "Hagcursequest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Morthal or Dawnstar Innkeeper"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/the-curse/",
+  "slug": "the-curse"
+ },
+ {
+  "category": "blackreach",
+  "name": "Relic’s Revival",
+  "name_links": [
+   {
+    "text": "Relic’s Revival",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/relics-revival/"
+   }
+  ],
+  "id": [
+   "DialogueTheRelic"
+  ],
+  "id_links": [],
+  "starter": [
+   "Relic – Blackreach War Quarters"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/relics-revival/",
+  "slug": "relics-revival"
+ },
+ {
+  "category": "blood-of-kings",
+  "name": "From the Blood of Kings",
+  "name_links": [
+   {
+    "text": "From the Blood of Kings",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/blood-of-kings/from-the-blood-of-kings/"
+   }
+  ],
+  "id": [
+   "3DNPCMQ1"
+  ],
+  "id_links": [],
+  "starter": [
+   "Elrindir – Drunken Huntsman"
+  ],
+  "starter_links": [
+   {
+    "text": "Elrindir",
+    "url": "https://www.uesp.net/wiki/Skyrim:Elrindir/"
+   }
+  ],
+  "prerequisites": [
+   "No Followers",
+   "Complete Dragon Rising",
+   "The Children Fair",
+   "Pit Dogs",
+   "Honor’s Calling",
+   "Spoken to Skjarn and Rumarin"
+  ],
+  "prerequisites_links": [
+   {
+    "text": "Dragon Rising",
+    "url": "https://www.uesp.net/wiki/Skyrim:Dragon_Rising/"
+   },
+   {
+    "text": "The Children Fair",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-children-fair/"
+   },
+   {
+    "text": "The Children Fair",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-children-fair/"
+   },
+   {
+    "text": "Pit Dogs",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/pit-dogs/"
+   },
+   {
+    "text": "Honor’s Calling",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/honors-calling/"
+   },
+   {
+    "text": "Skjarn",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/haafingar/skjarn/"
+   },
+   {
+    "text": "Rumarin",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/winterhold/rumarin/"
+   }
+  ],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/blood-of-kings/from-the-blood-of-kings/",
+  "slug": "from-the-blood-of-kings"
+ },
+ {
+  "category": "blood-of-kings",
+  "name": "Faces and Names",
+  "name_links": [
+   {
+    "text": "Faces and Names",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/blood-of-kings/from-the-blood-of-kings/faces-and-names/"
+   }
+  ],
+  "id": [
+   "3DNPCMQ2"
+  ],
+  "id_links": [],
+  "starter": [
+   "Zora – Riverwood"
+  ],
+  "starter_links": [
+   {
+    "text": "Zora",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/whiterun/zora/"
+   }
+  ],
+  "prerequisites": [
+   "From the Blood of Kings"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/blood-of-kings/from-the-blood-of-kings/faces-and-names/",
+  "slug": "faces-and-names"
+ },
+ {
+  "category": "blood-of-kings",
+  "name": "The Bloodsmith",
+  "name_links": [
+   {
+    "text": "The Bloodsmith",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/blood-of-kings/from-the-blood-of-kings/faces-and-names/the-bloodsmith/"
+   }
+  ],
+  "id": [
+   "3DNPCMQ3"
+  ],
+  "id_links": [],
+  "starter": [
+   "Isobel"
+  ],
+  "starter_links": [
+   {
+    "text": "Isobel",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/falkreath/isobel/"
+   }
+  ],
+  "prerequisites": [
+   "From the Blood of Kings"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/blood-of-kings/from-the-blood-of-kings/faces-and-names/the-bloodsmith/",
+  "slug": "the-bloodsmith"
+ },
+ {
+  "category": "blood-of-kings",
+  "name": "The Harbinger of Us All",
+  "name_links": [
+   {
+    "text": "The Harbinger of Us All",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/blood-of-kings/from-the-blood-of-kings/faces-and-names/the-harbinger-of-us-all/"
+   }
+  ],
+  "id": [
+   "3DNPCMQ4"
+  ],
+  "id_links": [],
+  "starter": [
+   "Courier"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "Faces and Names",
+   "The Bloodsmith"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/blood-of-kings/from-the-blood-of-kings/faces-and-names/the-harbinger-of-us-all/",
+  "slug": "the-harbinger-of-us-all"
+ },
+ {
+  "category": "blood-of-kings",
+  "name": "Blood and Bones",
+  "name_links": [
+   {
+    "text": "Blood and Bones",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/blood-of-kings/from-the-blood-of-kings/faces-and-names/the-harbinger-of-us-all/blood-and-bones/"
+   }
+  ],
+  "id": [
+   "3DNPCMQ5"
+  ],
+  "id_links": [],
+  "starter": [
+   "Falatild – Rorikstead"
+  ],
+  "starter_links": [
+   {
+    "text": "Falatild",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/quest-npcs/falatild/"
+   }
+  ],
+  "prerequisites": [
+   "The Harbinger of Us All"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/blood-of-kings/from-the-blood-of-kings/faces-and-names/the-harbinger-of-us-all/blood-and-bones/",
+  "slug": "blood-and-bones"
+ },
+ {
+  "category": "blood-of-kings",
+  "name": "The Beast Who Cannot Be Slain",
+  "name_links": [
+   {
+    "text": "The Beast Who Cannot Be Slain",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/blood-of-kings/from-the-blood-of-kings/faces-and-names/the-harbinger-of-us-all/blood-and-bones/the-beast-who-cannot-be-slain/"
+   }
+  ],
+  "id": [
+   "3DNPCMQ6"
+  ],
+  "id_links": [],
+  "starter": [
+   "Karras – Greenwood Shack"
+  ],
+  "starter_links": [
+   {
+    "text": "Karras",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/quest-npcs/karras/"
+   }
+  ],
+  "prerequisites": [
+   "Blood and Bones"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/blood-of-kings/from-the-blood-of-kings/faces-and-names/the-harbinger-of-us-all/blood-and-bones/the-beast-who-cannot-be-slain/",
+  "slug": "the-beast-who-cannot-be-slain"
+ },
+ {
+  "category": "blood-of-kings",
+  "name": "An End to Keep",
+  "name_links": [
+   {
+    "text": "An End to Keep",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/blood-of-kings/from-the-blood-of-kings/faces-and-names/the-harbinger-of-us-all/blood-and-bones/the-beast-who-cannot-be-slain/an-end-to-keep/"
+   }
+  ],
+  "id": [
+   "3DNPCMQ7"
+  ],
+  "id_links": [],
+  "starter": [
+   "Helcyon – Drunken Huntsman"
+  ],
+  "starter_links": [
+   {
+    "text": "Helcyon",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/quest-npcs/helcyon/"
+   }
+  ],
+  "prerequisites": [
+   "The Beast Who Cannot Be Slain"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/blood-of-kings/from-the-blood-of-kings/faces-and-names/the-harbinger-of-us-all/blood-and-bones/the-beast-who-cannot-be-slain/an-end-to-keep/",
+  "slug": "an-end-to-keep"
+ },
+ {
+  "category": "darkened-steel",
+  "name": "Darkened Steel",
+  "name_links": [
+   {
+    "text": "Darkened Steel",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/darkened-steel/darkened-steel/"
+   }
+  ],
+  "id": [
+   "3dmcue"
+  ],
+  "id_links": [],
+  "starter": [
+   "Thoring -Windpeak Inn"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "A Rose Without Thorns",
+   "Killed Nimhe",
+   "Tikrid ’s Backstory Accessed and Not in Party",
+   "No Erevan in party"
+  ],
+  "prerequisites_links": [
+   {
+    "text": "A Rose Without Thorns",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/a-rose-without-thorns/"
+   },
+   {
+    "text": "Tikrid",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/the-pale/tikrid/"
+   },
+   {
+    "text": "Erevan",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/eastmarch/erevan/"
+   }
+  ],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/darkened-steel/darkened-steel/",
+  "slug": "darkened-steel"
+ },
+ {
+  "category": "darkened-steel",
+  "name": "A Daedra in the Dark",
+  "name_links": [
+   {
+    "text": "A Daedra in the Dark",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/darkened-steel/darkened-steel/a-daedra-in-the-dark/"
+   }
+  ],
+  "id": [
+   "3dmcue2"
+  ],
+  "id_links": [],
+  "starter": [
+   "Gancielo – Winking Skeever"
+  ],
+  "starter_links": [
+   {
+    "text": "Gancielo",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/quest-npcs/gancielo/"
+   }
+  ],
+  "prerequisites": [
+   "Darkened Steel"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/darkened-steel/darkened-steel/a-daedra-in-the-dark/",
+  "slug": "a-daedra-in-the-dark"
+ },
+ {
+  "category": "darkened-steel",
+  "name": "Cat and Mouse",
+  "name_links": [
+   {
+    "text": "Cat and Mouse",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/darkened-steel/darkened-steel/a-daedra-in-the-dark/cat-and-mouse/"
+   }
+  ],
+  "id": [
+   "3dmcue3"
+  ],
+  "id_links": [],
+  "starter": [
+   "Tikrid – Solitude"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "A Daedra in the Dark"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/darkened-steel/darkened-steel/a-daedra-in-the-dark/cat-and-mouse/",
+  "slug": "cat-and-mouse"
+ },
+ {
+  "category": "darkened-steel",
+  "name": "Deathbroker",
+  "name_links": [
+   {
+    "text": "Deathbroker",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/darkened-steel/a-daedra-in-the-dark/cat-and-mouse/deathbroker/"
+   }
+  ],
+  "id": [
+   "3dmcue4"
+  ],
+  "id_links": [],
+  "starter": [
+   "Erevan – Temple of Talos"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "Cat and Mouse"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/darkened-steel/a-daedra-in-the-dark/cat-and-mouse/deathbroker/",
+  "slug": "deathbroker"
+ },
+ {
+  "category": "darkened-steel",
+  "name": "A Path Of Bones",
+  "name_links": [],
+  "id": [
+   "3dmcue5"
+  ],
+  "id_links": [],
+  "starter": [
+   "Erwen – Shrine of Azura"
+  ],
+  "starter_links": [
+   {
+    "text": "Erwen",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/quest-npcs/erwen/"
+   }
+  ],
+  "prerequisites": [
+   "Deathbroker"
+  ],
+  "prerequisites_links": [],
+  "url": null,
+  "slug": null
+ },
+ {
+  "category": "darkened-steel",
+  "name": "The Face of the Ghost",
+  "name_links": [
+   {
+    "text": "The Face of the Ghost",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/darkened-steel/darkened-steel/a-daedra-in-the-dark/cat-and-mouse/deathbroker/a-path-of-bones/the-face-of-the-ghost/"
+   }
+  ],
+  "id": [
+   "3dmcue6"
+  ],
+  "id_links": [],
+  "starter": [
+   "Tikrid/ Krillo – Dawnstar"
+  ],
+  "starter_links": [
+   {
+    "text": "Krillo",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/quest-npcs/krillo/"
+   }
+  ],
+  "prerequisites": [
+   "A Path Of Bones"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/darkened-steel/darkened-steel/a-daedra-in-the-dark/cat-and-mouse/deathbroker/a-path-of-bones/the-face-of-the-ghost/",
+  "slug": "the-face-of-the-ghost"
+ },
+ {
+  "category": "eastmarch",
+  "name": "Brother and Keeper",
+  "name_links": [
+   {
+    "text": "Brother and Keeper",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/brother-and-keeper/"
+   }
+  ],
+  "id": [
+   "Raynesgriffithquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Griffith at Mixwater Mill – Courier spawns after relevant conversation"
+  ],
+  "starter_links": [
+   {
+    "text": "Griffith",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/eastmarch/griffith/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/brother-and-keeper/",
+  "slug": "brother-and-keeper"
+ },
+ {
+  "category": "eastmarch",
+  "name": "Bards, Beasts, and Beauties",
+  "name_links": [
+   {
+    "text": "Bards, Beasts, and Beauties",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/bards-beasts-and-beauties/"
+   }
+  ],
+  "id": [
+   "Amaleequest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Amalee – Eldergleam Sanctuary"
+  ],
+  "starter_links": [
+   {
+    "text": "Amalee",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/eastmarch/amalee/"
+   }
+  ],
+  "prerequisites": [
+   "Take Amalee to the Temple of Dibella in Markarth"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/bards-beasts-and-beauties/",
+  "slug": "bards-beasts-and-beauties"
+ },
+ {
+  "category": "eastmarch",
+  "name": "A Rose Without Thorns",
+  "name_links": [
+   {
+    "text": "A Rose Without Thorns",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/a-rose-without-thorns/"
+   }
+  ],
+  "id": [
+   "Erevanquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Hiram – Braidwood Inn"
+  ],
+  "starter_links": [
+   {
+    "text": "Hiram",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/quest-npcs/hiram/"
+   }
+  ],
+  "prerequisites": [
+   "Spoken to Erevan and hit a trigger box in one of various cities",
+   "A Blade in the Dark not running"
+  ],
+  "prerequisites_links": [
+   {
+    "text": "Erevan",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/eastmarch/erevan/"
+   }
+  ],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/a-rose-without-thorns/",
+  "slug": "a-rose-without-thorns"
+ },
+ {
+  "category": "eastmarch",
+  "name": "The Elven Sword",
+  "name_links": [
+   {
+    "text": "The Elven Sword",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/the-elven-sword/"
+   }
+  ],
+  "id": [
+   "Vartheimquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Pelgurt – Candlehearth Hall"
+  ],
+  "starter_links": [
+   {
+    "text": "Pelgurt",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/quest-npcs/pelgurt/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/the-elven-sword/",
+  "slug": "the-elven-sword"
+ },
+ {
+  "category": "eastmarch",
+  "name": "Azzarian’s Gold",
+  "name_links": [
+   {
+    "text": "Azzarian’s Gold",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/azzarians-gold/"
+   }
+  ],
+  "id": [
+   "DialogueAzzarian"
+  ],
+  "id_links": [],
+  "starter": [
+   "Azzarian – Windhelm New Gnisis Cornerclub"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/azzarians-gold/",
+  "slug": "azzarians-gold"
+ },
+ {
+  "category": "falkreath",
+  "name": "The Children Fair",
+  "name_links": [
+   {
+    "text": "The Children Fair",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-children-fair/"
+   }
+  ],
+  "id": [
+   "Zoraquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Zora"
+  ],
+  "starter_links": [
+   {
+    "text": "Zora",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/whiterun/zora/"
+   }
+  ],
+  "prerequisites": [
+   "Be Outside of Riverwood",
+   "Be Inside an Inn",
+   "At least one location or quest based conversation with Zora"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-children-fair/",
+  "slug": "the-children-fair"
+ },
+ {
+  "category": "falkreath",
+  "name": "The Way of the Nine",
+  "name_links": [
+   {
+    "text": "The Way of the Nine",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-way-of-the-nine/"
+   }
+  ],
+  "id": [
+   "Svashniquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "S’vashni – PeakshadeTower"
+  ],
+  "starter_links": [
+   {
+    "text": "S’vashni",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/falkreath/svashni/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-way-of-the-nine/",
+  "slug": "the-way-of-the-nine"
+ },
+ {
+  "category": "falkreath",
+  "name": "The Aldmeri Prisoner",
+  "name_links": [],
+  "id": [
+   "DialogueNair, DJGQuest, DJGQuest2"
+  ],
+  "id_links": [],
+  "starter": [
+   "Daenlyn Oakhollow"
+  ],
+  "starter_links": [
+   {
+    "text": "Daenlyn Oakhollow",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/falkreath/daenlyn-oakhollow/"
+   }
+  ],
+  "prerequisites": [
+   "Honor’s Calling",
+   "Brother and Keeper"
+  ],
+  "prerequisites_links": [
+   {
+    "text": "Honor’s Calling",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/honors-calling/"
+   },
+   {
+    "text": "Brother and Keeper",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/brother-and-keeper/"
+   }
+  ],
+  "url": null,
+  "slug": null
+ },
+ {
+  "category": "falkreath",
+  "name": "The Paper Mirror",
+  "name_links": [
+   {
+    "text": "The Paper Mirror",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/the-paper-mirror/"
+   }
+  ],
+  "id": [
+   "Bookquest3dnpc"
+  ],
+  "id_links": [],
+  "starter": [
+   "Book – Anise’s Cabin Cellar"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/the-paper-mirror/",
+  "slug": "the-paper-mirror"
+ },
+ {
+  "category": "falkreath",
+  "name": "Hunter’s Quarry",
+  "name_links": [
+   {
+    "text": "Hunter’s Quarry",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/hunters-quarry/"
+   }
+  ],
+  "id": [
+   "DialogueBrakh"
+  ],
+  "id_links": [],
+  "starter": [
+   "Brakh /Keerava"
+  ],
+  "starter_links": [
+   {
+    "text": "Brakh",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/falkreath/brakh/"
+   }
+  ],
+  "prerequisites": [
+   "Spoken to Brakh at Hunter’s Rest and Shrine of Boethiah"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/hunters-quarry/",
+  "slug": "hunters-quarry"
+ },
+ {
+  "category": "falkreath",
+  "name": "Thrice-Bitten, Once Shy",
+  "name_links": [
+   {
+    "text": "Thrice-Bitten, Once Shy",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/thrice-bitten-once-shy/"
+   }
+  ],
+  "id": [
+   "DialogueThriceBitten"
+  ],
+  "id_links": [],
+  "starter": [
+   "Thrice-Bitten – Falkreath Grave Concoctions"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/thrice-bitten-once-shy/",
+  "slug": "thrice-bitten-once-shy"
+ },
+ {
+  "category": "haafingar",
+  "name": "The Radiant Dark",
+  "name_links": [
+   {
+    "text": "The Radiant Dark",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/full-quests/the-radiant-dark/"
+   }
+  ],
+  "id": [
+   "RDQuest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Corpulus – Winking Skeever"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "Forgotten Lore",
+   "Dragon Rising"
+  ],
+  "prerequisites_links": [
+   {
+    "text": "Forgotten Lore",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/full-quests/forgotten-lore/"
+   }
+  ],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/full-quests/the-radiant-dark/",
+  "slug": "the-radiant-dark"
+ },
+ {
+  "category": "haafingar",
+  "name": "Birds of a Feather",
+  "name_links": [
+   {
+    "text": "Birds of a Feather",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/birds-of-a-feather/"
+   }
+  ],
+  "id": [
+   "hagquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Corpulus – Winking Skeever"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/birds-of-a-feather/",
+  "slug": "birds-of-a-feather"
+ },
+ {
+  "category": "haafingar",
+  "name": "The Immortal Coil",
+  "name_links": [
+   {
+    "text": "The Immortal Coil",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-immortal-coil/"
+   }
+  ],
+  "id": [
+   "Arilwaenquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Fironet – Winking Skeever or Note at the Temple of the Divines Talos Altar"
+  ],
+  "starter_links": [
+   {
+    "text": "Fironet",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/haafingar/fironet/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-immortal-coil/",
+  "slug": "the-immortal-coil"
+ },
+ {
+  "category": "haafingar",
+  "name": "The Paper Mirror",
+  "name_links": [
+   {
+    "text": "The Paper Mirror",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/the-paper-mirror/"
+   }
+  ],
+  "id": [
+   "Bookquest3dnpc"
+  ],
+  "id_links": [],
+  "starter": [
+   "Breton – Winking Skeever"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/the-paper-mirror/",
+  "slug": "the-paper-mirror"
+ },
+ {
+  "category": "haafingar",
+  "name": "The Carver and The Collector",
+  "name_links": [],
+  "id": [
+   "DialogueYtharil"
+  ],
+  "id_links": [],
+  "starter": [
+   "Breton – Winking Skeever"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": null,
+  "slug": null
+ },
+ {
+  "category": "haafingar",
+  "name": "The Law Always Wins",
+  "name_links": [
+   {
+    "text": "The Law Always Wins",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/the-law-always-wins/"
+   }
+  ],
+  "id": [
+   "DialogueRaynes"
+  ],
+  "id_links": [],
+  "starter": [
+   "Raynes – Lost Echo Cave"
+  ],
+  "starter_links": [
+   {
+    "text": "Raynes",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/haafingar/raynes/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/the-law-always-wins/",
+  "slug": "the-law-always-wins"
+ },
+ {
+  "category": "haafingar",
+  "name": "Spell it Out For Me",
+  "name_links": [],
+  "id": [
+   "CassockQuest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Cassock – Winking Skeever"
+  ],
+  "starter_links": [
+   {
+    "text": "Cassock",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/haafingar/cassock/"
+   }
+  ],
+  "prerequisites": [
+   "Spoken to Fironet"
+  ],
+  "prerequisites_links": [],
+  "url": null,
+  "slug": null
+ },
+ {
+  "category": "haafingar",
+  "name": "A Thousand Words",
+  "name_links": [
+   {
+    "text": "A Thousand Words",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/a-thousand-words/"
+   }
+  ],
+  "id": [
+   "Paintingquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Halcar – Solitude Radiant Raiment"
+  ],
+  "starter_links": [
+   {
+    "text": "Halcar",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/haafingar/halcar/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/a-thousand-words/",
+  "slug": "a-thousand-words"
+ },
+ {
+  "category": "hjaalmarch",
+  "name": "Honor’s Calling",
+  "name_links": [
+   {
+    "text": "Honor’s Calling",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/honors-calling/"
+   }
+  ],
+  "id": [
+   "Anumlaquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Anum-La"
+  ],
+  "starter_links": [
+   {
+    "text": "Anum-La",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/hjaalmarch/anum-la/"
+   }
+  ],
+  "prerequisites": [
+   "Take Anum-La to Jorrvaskr and listen to the relevant conversation"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/honors-calling/",
+  "slug": "honors-calling"
+ },
+ {
+  "category": "hjaalmarch",
+  "name": "The Sleeping Giant",
+  "name_links": [
+   {
+    "text": "The Sleeping Giant",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-sleeping-giant/"
+   }
+  ],
+  "id": [
+   "Rumarinquest2"
+  ],
+  "id_links": [],
+  "starter": [
+   "Rumarin"
+  ],
+  "starter_links": [
+   {
+    "text": "Rumarin",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/winterhold/rumarin/"
+   }
+  ],
+  "prerequisites": [
+   "Be outside Riverwood or Riften",
+   "Spoken to Fjona",
+   "Assisted Valdr at Moss Mother Cavern",
+   "No Other Followers in Party",
+   "Blood of Kings Complete or Unstarted"
+  ],
+  "prerequisites_links": [
+   {
+    "text": "Fjona",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/falkreath/fjona/"
+   }
+  ],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-sleeping-giant/",
+  "slug": "the-sleeping-giant"
+ },
+ {
+  "category": "hjaalmarch",
+  "name": "The Loudest Whisper",
+  "name_links": [
+   {
+    "text": "The Loudest Whisper",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-loudest-whisper/"
+   }
+  ],
+  "id": [
+   "DialogueJasparGaerston"
+  ],
+  "id_links": [],
+  "starter": [
+   "The Stone Hand – Read the book on Al’Hassan ‘s table and bring to Jaspar"
+  ],
+  "starter_links": [
+   {
+    "text": "The Stone Hand",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/books/the-stone-hand/"
+   },
+   {
+    "text": "Al’Hassan",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/hjaalmarch/alhassan/"
+   },
+   {
+    "text": "Jaspar",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/the-pale/jaspar-gaerston/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-loudest-whisper/",
+  "slug": "the-loudest-whisper"
+ },
+ {
+  "category": "hjaalmarch",
+  "name": "A Crabber’s Wife",
+  "name_links": [
+   {
+    "text": "A Crabber’s Wife",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/a-crabbers-wife/"
+   }
+  ],
+  "id": [
+   "Jurykquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Juryk – Crabber’s Shanty"
+  ],
+  "starter_links": [
+   {
+    "text": "Juryk",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/hjaalmarch/juryk/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/a-crabbers-wife/",
+  "slug": "a-crabbers-wife"
+ },
+ {
+  "category": "hjaalmarch",
+  "name": "The Curse",
+  "name_links": [
+   {
+    "text": "The Curse",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/the-curse/"
+   }
+  ],
+  "id": [
+   "Hagcursequest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Morthal or Dawnstar Innkeeper"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/the-curse/",
+  "slug": "the-curse"
+ },
+ {
+  "category": "the-pale",
+  "name": "The Way to a Big Oaf’s Heart",
+  "name_links": [
+   {
+    "text": "The Way to a Big Oaf’s Heart",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-way-to-a-big-oafs-heart/"
+   }
+  ],
+  "id": [
+   "Horkerquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Callen – Nightgate Inn"
+  ],
+  "starter_links": [
+   {
+    "text": "Callen",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/the-pale/callen/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-way-to-a-big-oafs-heart/",
+  "slug": "the-way-to-a-big-oafs-heart"
+ },
+ {
+  "category": "the-pale",
+  "name": "The Loudest Whisper",
+  "name_links": [
+   {
+    "text": "The Loudest Whisper",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-loudest-whisper/"
+   }
+  ],
+  "id": [
+   "DialogueJasparGaerston"
+  ],
+  "id_links": [],
+  "starter": [
+   "Jaspar – Dawnstar"
+  ],
+  "starter_links": [
+   {
+    "text": "Jaspar",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/the-pale/jaspar-gaerston/"
+   }
+  ],
+  "prerequisites": [
+   "Read The Stone Hand in Morthal",
+   "Have Jaspar mention the Orc"
+  ],
+  "prerequisites_links": [
+   {
+    "text": "The Stone Hand",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/books/the-stone-hand/"
+   }
+  ],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-loudest-whisper/",
+  "slug": "the-loudest-whisper"
+ },
+ {
+  "category": "the-pale",
+  "name": "The Sleeping Giant",
+  "name_links": [
+   {
+    "text": "The Sleeping Giant",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-sleeping-giant/"
+   }
+  ],
+  "id": [
+   "Rumarinquest2"
+  ],
+  "id_links": [],
+  "starter": [
+   "Rumarin – Yorgrim’s Overlook"
+  ],
+  "starter_links": [
+   {
+    "text": "Rumarin",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/winterhold/rumarin/"
+   }
+  ],
+  "prerequisites": [
+   "Be outside Riverwood or Riften",
+   "Spoken to Fjona",
+   "Assisted Valdr at Moss Mother Cavern",
+   "No Other Followers in Party",
+   "Blood of Kings Complete or Unstarted"
+  ],
+  "prerequisites_links": [
+   {
+    "text": "Fjona",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/falkreath/fjona/"
+   }
+  ],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-sleeping-giant/",
+  "slug": "the-sleeping-giant"
+ },
+ {
+  "category": "the-pale",
+  "name": "A Spell for Rumarin",
+  "name_links": [
+   {
+    "text": "A Spell for Rumarin",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/a-spell-for-rumarin/"
+   }
+  ],
+  "id": [
+   "Rumarinquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Rumarin – Yorgrim’s Overlook"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "Be at an inn",
+   "Mages Guild Questline",
+   "One quest or location specific conversation with Rumarin",
+   "Forgotten Lore"
+  ],
+  "prerequisites_links": [
+   {
+    "text": "Forgotten Lore",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/full-quests/forgotten-lore/"
+   }
+  ],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/a-spell-for-rumarin/",
+  "slug": "a-spell-for-rumarin"
+ },
+ {
+  "category": "the-reach",
+  "name": "The Raven of Anvil",
+  "name_links": [
+   {
+    "text": "The Raven of Anvil",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-raven-of-anvil/"
+   }
+  ],
+  "id": [
+   "Asteriaquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Asteria – Old Hroldan"
+  ],
+  "starter_links": [
+   {
+    "text": "Asteria",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/the-reach/asteria/"
+   }
+  ],
+  "prerequisites": [
+   "Spoken to Orenius"
+  ],
+  "prerequisites_links": [
+   {
+    "text": "Orenius",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/haafingar/orenius/"
+   }
+  ],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-raven-of-anvil/",
+  "slug": "the-raven-of-anvil"
+ },
+ {
+  "category": "the-reach",
+  "name": "Bards, Beasts, and Beauties",
+  "name_links": [
+   {
+    "text": "Bards, Beasts, and Beauties",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/bards-beasts-and-beauties/"
+   }
+  ],
+  "id": [
+   "Amaleequest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Amalee – Temple of Dibella"
+  ],
+  "starter_links": [
+   {
+    "text": "Amalee",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/eastmarch/amalee/"
+   }
+  ],
+  "prerequisites": [
+   "Received Amalee’s Blessing in The Way of the Nine"
+  ],
+  "prerequisites_links": [
+   {
+    "text": "The Way of the Nine",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-way-of-the-nine/"
+   }
+  ],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/bards-beasts-and-beauties/",
+  "slug": "bards-beasts-and-beauties"
+ },
+ {
+  "category": "the-reach",
+  "name": "Pit Dogs",
+  "name_links": [
+   {
+    "text": "Pit Dogs",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/pit-dogs/"
+   }
+  ],
+  "id": [
+   "Gorrquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Zora / Gorr"
+  ],
+  "starter_links": [
+   {
+    "text": "Zora",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/whiterun/zora/"
+   },
+   {
+    "text": "Gorr",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/whiterun/gorr/"
+   }
+  ],
+  "prerequisites": [
+   "Met Gorr in both Ivarstead and Markarth"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/pit-dogs/",
+  "slug": "pit-dogs"
+ },
+ {
+  "category": "the-reach",
+  "name": "The Teleportation Machine",
+  "name_links": [
+   {
+    "text": "The Teleportation Machine",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-teleportation-machine/"
+   }
+  ],
+  "id": [
+   "Aldiquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Kleppr – Silver-Blood Inn"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "Spoken to Two-Tails"
+  ],
+  "prerequisites_links": [
+   {
+    "text": "Two-Tails",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/the-reach/two-tails/"
+   }
+  ],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-teleportation-machine/",
+  "slug": "the-teleportation-machine"
+ },
+ {
+  "category": "the-reach",
+  "name": "Stolen Property",
+  "name_links": [
+   {
+    "text": "Stolen Property",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/stolen-property/"
+   }
+  ],
+  "id": [
+   "Warrensquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Beggar – Markarth Warrens"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "The Forsworn Conspiracy"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/stolen-property/",
+  "slug": "stolen-property"
+ },
+ {
+  "category": "the-reach",
+  "name": "Mogo’s Mead",
+  "name_links": [
+   {
+    "text": "Mogo’s Mead",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/mogos-mead/"
+   }
+  ],
+  "id": [
+   "Beatricequest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Beatrice – Camp North of Druadach Redoubt"
+  ],
+  "starter_links": [
+   {
+    "text": "Beatrice",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/the-reach/beatrice/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/mogos-mead/",
+  "slug": "mogos-mead"
+ },
+ {
+  "category": "the-reach",
+  "name": "The Carver and The Collector",
+  "name_links": [],
+  "id": [
+   "DialogueYtharil"
+  ],
+  "id_links": [],
+  "starter": [
+   "Ytharil – Barrow Near Dushnikh Yal and Reachwind Eyrie"
+  ],
+  "starter_links": [
+   {
+    "text": "Ytharil",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/the-reach/ytharil/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": null,
+  "slug": null
+ },
+ {
+  "category": "the-reach",
+  "name": "Children of the Dust",
+  "name_links": [
+   {
+    "text": "Children of the Dust",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/children-of-the-dust/"
+   }
+  ],
+  "id": [
+   "Arielequest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Ariele – Ariele’s Cabin"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/children-of-the-dust/",
+  "slug": "children-of-the-dust"
+ },
+ {
+  "category": "the-rift",
+  "name": "To Warm Sands",
+  "name_links": [
+   {
+    "text": "To Warm Sands",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/to-warm-sands/"
+   }
+  ],
+  "id": [
+   "Kjoliquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Kjoli – Trees Southeast of Shor’s Stone"
+  ],
+  "starter_links": [
+   {
+    "text": "Kjoli",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/the-rift/kjoli/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/to-warm-sands/",
+  "slug": "to-warm-sands"
+ },
+ {
+  "category": "the-rift",
+  "name": "Bards, Beasts, and Beauties",
+  "name_links": [
+   {
+    "text": "Bards, Beasts, and Beauties",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/bards-beasts-and-beauties/"
+   }
+  ],
+  "id": [
+   "Amaleequest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Amalee – Temple of Dibella"
+  ],
+  "starter_links": [
+   {
+    "text": "Amalee",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/eastmarch/amalee/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/bards-beasts-and-beauties/",
+  "slug": "bards-beasts-and-beauties"
+ },
+ {
+  "category": "the-rift",
+  "name": "Pit Dogs",
+  "name_links": [
+   {
+    "text": "Pit Dogs",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/pit-dogs/"
+   }
+  ],
+  "id": [
+   "Gorrquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Zora / Gorr"
+  ],
+  "starter_links": [
+   {
+    "text": "Zora",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/whiterun/zora/"
+   },
+   {
+    "text": "Gorr",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/whiterun/gorr/"
+   }
+  ],
+  "prerequisites": [
+   "Met Gorr in both Ivarstead and Markarth"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/pit-dogs/",
+  "slug": "pit-dogs"
+ },
+ {
+  "category": "the-rift",
+  "name": "Vigilance and Virtue",
+  "name_links": [
+   {
+    "text": "Vigilance and Virtue",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/vigilance-and-virtue/"
+   }
+  ],
+  "id": [
+   "Viranyaquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Viranya /Keerava"
+  ],
+  "starter_links": [
+   {
+    "text": "Viranya",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/the-pale/viranya/"
+   }
+  ],
+  "prerequisites": [
+   "Spoken to Among-the-Hist",
+   "Spoken to Rinori",
+   "Received Viranya’s Blessing in the Way of the Nine",
+   "No Followers in Party"
+  ],
+  "prerequisites_links": [
+   {
+    "text": "Among-the-Hist",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/the-rift/among-the-hist/"
+   },
+   {
+    "text": "Rinori",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/eastmarch/rinori/"
+   },
+   {
+    "text": "Way of the Nine",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-way-of-the-nine/"
+   }
+  ],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/vigilance-and-virtue/",
+  "slug": "vigilance-and-virtue"
+ },
+ {
+  "category": "the-rift",
+  "name": "Idle Dreams",
+  "name_links": [
+   {
+    "text": "Idle Dreams",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/idle-dreams/"
+   }
+  ],
+  "id": [
+   "FicusDialogue/ AmicusDialogue"
+  ],
+  "id_links": [],
+  "starter": [
+   "Amicus – Haelga’s Bunkhouse"
+  ],
+  "starter_links": [
+   {
+    "text": "Amicus",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/the-rift/amicus/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/idle-dreams/",
+  "slug": "idle-dreams"
+ },
+ {
+  "category": "the-rift",
+  "name": "The Conspiracy of the 7000 Steps",
+  "name_links": [
+   {
+    "text": "The Conspiracy of the 7000 Steps",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/the-conspiracy-of-the-7000-steps/"
+   }
+  ],
+  "id": [
+   "DialogueDarrakki"
+  ],
+  "id_links": [],
+  "starter": [
+   "Dar’rakki – Ivarstead"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/the-conspiracy-of-the-7000-steps/",
+  "slug": "the-conspiracy-of-the-7000-steps"
+ },
+ {
+  "category": "the-rift",
+  "name": "Hunter’s Quarry",
+  "name_links": [
+   {
+    "text": "Hunter’s Quarry",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/hunters-quarry/"
+   }
+  ],
+  "id": [
+   "DialogueBrakh"
+  ],
+  "id_links": [],
+  "starter": [
+   "Keerava – Bee and Barb"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "Spoken to Brakh at Hunter’s Rest and Shrine of Boethiah"
+  ],
+  "prerequisites_links": [
+   {
+    "text": "Brakh",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/falkreath/brakh/"
+   }
+  ],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/hunters-quarry/",
+  "slug": "hunters-quarry"
+ },
+ {
+  "category": "the-rift",
+  "name": "Bite the Hand That Feeds You",
+  "name_links": [
+   {
+    "text": "Bite the Hand That Feeds You",
+    "url": " https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/bite-the-hand-that-feeds-you/"
+   }
+  ],
+  "id": [
+   "Lurgokquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Anum-La – Riften"
+  ],
+  "starter_links": [
+   {
+    "text": "Anum-La",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/hjaalmarch/anum-la/"
+   }
+  ],
+  "prerequisites": [
+   "Spoken to Anum-La at the end of Blood of Kings",
+   "The Cursed Tribe"
+  ],
+  "prerequisites_links": [],
+  "url": " https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/bite-the-hand-that-feeds-you/",
+  "slug": "bite-the-hand-that-feeds-you"
+ },
+ {
+  "category": "the-rift",
+  "name": "Robber’s Refuge",
+  "name_links": [],
+  "id": [
+   "RobbersRefuge3DNPC"
+  ],
+  "id_links": [],
+  "starter": [
+   "Robber’s Refuge"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "Darkened Steel Questline – Deathbroker"
+  ],
+  "prerequisites_links": [
+   {
+    "text": "Darkened Steel",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/darkened-steel/"
+   },
+   {
+    "text": "Deathbroker",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/darkened-steel/a-daedra-in-the-dark/cat-and-mouse/deathbroker/"
+   }
+  ],
+  "url": null,
+  "slug": null
+ },
+ {
+  "category": "the-rift",
+  "name": "Black Robes",
+  "name_links": [],
+  "id": [
+   "BlackRobesQuest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Anum-La – Riften"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "Bite the Hand that Feeds You"
+  ],
+  "prerequisites_links": [
+   {
+    "text": "Bite the Hand that Feeds You",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/bite-the-hand-that-feeds-you/"
+   }
+  ],
+  "url": null,
+  "slug": null
+ },
+ {
+  "category": "the-rift",
+  "name": "The Milk-Drinker",
+  "name_links": [],
+  "id": [
+   "DialogueJilkmar"
+  ],
+  "id_links": [],
+  "starter": [
+   "Jilkmar – Robber’s Refuge"
+  ],
+  "starter_links": [
+   {
+    "text": "Jilkmar",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/robbers-refuge/jilkmar/"
+   }
+  ],
+  "prerequisites": [
+   "Supplied Food Stocks to Robber’s Refuge",
+   "Day is Middas"
+  ],
+  "prerequisites_links": [],
+  "url": null,
+  "slug": null
+ },
+ {
+  "category": "the-rift",
+  "name": "The House on the Hill",
+  "name_links": [],
+  "id": [
+   "HWSQuest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Bilbus – Robber’s Refuge"
+  ],
+  "starter_links": [
+   {
+    "text": "Bilbus",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/robbers-refuge/bilbus/"
+   }
+  ],
+  "prerequisites": [
+   "Supplied Food Stocks to Robber’s Refuge",
+   "Day is Turdas"
+  ],
+  "prerequisites_links": [],
+  "url": null,
+  "slug": null
+ },
+ {
+  "category": "the-rift",
+  "name": "Tailor Made",
+  "name_links": [
+   {
+    "text": "Tailor Made",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/tailor-made-a-good-fit/"
+   }
+  ],
+  "id": [
+   "Skjelquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Skjel – Lost Prospect Mine"
+  ],
+  "starter_links": [
+   {
+    "text": "Skjel",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/the-rift/skjel/"
+   }
+  ],
+  "prerequisites": [
+   "Recruit Skjel as follower and speak to him"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/tailor-made-a-good-fit/",
+  "slug": "tailor-made-a-good-fit"
+ },
+ {
+  "category": "the-rift",
+  "name": "Fenced In",
+  "name_links": [
+   {
+    "text": "Fenced In",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/fenced-in/"
+   }
+  ],
+  "id": [
+   "Morndasargonianquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Morndas"
+  ],
+  "starter_links": [
+   {
+    "text": "Morndas",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/haafingar/morndas/"
+   }
+  ],
+  "prerequisites": [
+   "Bite the Hand that Feeds You"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/fenced-in/",
+  "slug": "fenced-in"
+ },
+ {
+  "category": "whiterun",
+  "name": "Honor’s Calling",
+  "name_links": [
+   {
+    "text": "Honor’s Calling",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/honors-calling/"
+   }
+  ],
+  "id": [
+   "Anumlaquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Anum-La"
+  ],
+  "starter_links": [
+   {
+    "text": "Anum-La",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/hjaalmarch/anum-la/"
+   }
+  ],
+  "prerequisites": [
+   "Take Anum-La to Jorrvaskr and listen to the relevant conversation"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/honors-calling/",
+  "slug": "honors-calling"
+ },
+ {
+  "category": "whiterun",
+  "name": "Pit Dogs",
+  "name_links": [
+   {
+    "text": "Pit Dogs",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/pit-dogs/"
+   }
+  ],
+  "id": [
+   "Gorrquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Zora / Gorr"
+  ],
+  "starter_links": [
+   {
+    "text": "Zora",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/whiterun/zora/"
+   },
+   {
+    "text": "Gorr",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/whiterun/gorr/"
+   }
+  ],
+  "prerequisites": [
+   "Met Gorr in both Ivarstead and Markarth"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/pit-dogs/",
+  "slug": "pit-dogs"
+ },
+ {
+  "category": "winterhold",
+  "name": "Forgotten Lore",
+  "name_links": [
+   {
+    "text": "Forgotten Lore",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/full-quests/forgotten-lore/"
+   }
+  ],
+  "id": [
+   "CWQQ2"
+  ],
+  "id_links": [],
+  "starter": [
+   "Olivia – Winterhold Arcanaeum"
+  ],
+  "starter_links": [
+   {
+    "text": "Olivia",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/winterhold/olivia/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/full-quests/forgotten-lore/",
+  "slug": "forgotten-lore"
+ },
+ {
+  "category": "winterhold",
+  "name": "The Gales of Guilt",
+  "name_links": [
+   {
+    "text": "The Gales of Guilt",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-gales-of-guilt/"
+   }
+  ],
+  "id": [
+   "Herranquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Herran – Winterhold Frozen Hearth"
+  ],
+  "starter_links": [
+   {
+    "text": "Herran",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/quest-npcs/herran/"
+   }
+  ],
+  "prerequisites": [
+   "None"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-gales-of-guilt/",
+  "slug": "the-gales-of-guilt"
+ },
+ {
+  "category": "winterhold",
+  "name": "The Sleeping Giant",
+  "name_links": [
+   {
+    "text": "The Sleeping Giant",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-sleeping-giant/"
+   }
+  ],
+  "id": [
+   "Rumarinquest2"
+  ],
+  "id_links": [],
+  "starter": [
+   "Rumarin"
+  ],
+  "starter_links": [
+   {
+    "text": "Rumarin",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/winterhold/rumarin/"
+   }
+  ],
+  "prerequisites": [
+   "Be outside Riverwood or Riften",
+   "Spoken to Fjona",
+   "Assisted Valdr at Moss Mother Cavern",
+   "No Other Followers in Party",
+   "Blood of Kings Complete or Unstarted"
+  ],
+  "prerequisites_links": [
+   {
+    "text": "Fjona",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/locations/falkreath/fjona/"
+   }
+  ],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/full-quests/the-sleeping-giant/",
+  "slug": "the-sleeping-giant"
+ },
+ {
+  "category": "winterhold",
+  "name": "A Spell for Rumarin",
+  "name_links": [
+   {
+    "text": "A Spell for Rumarin",
+    "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/a-spell-for-rumarin/"
+   }
+  ],
+  "id": [
+   "Rumarinquest"
+  ],
+  "id_links": [],
+  "starter": [
+   "Rumarin – Yorgrim’s Overlook"
+  ],
+  "starter_links": [],
+  "prerequisites": [
+   "Be at an inn",
+   "Mages Guild Questline",
+   "One quest or location specific conversation with Rumarin",
+   "Forgotten Lore"
+  ],
+  "prerequisites_links": [],
+  "url": "https://3dnpc.com/wiki/interesting-npcs/quests/miscellaneous-quests/a-spell-for-rumarin/",
+  "slug": "a-spell-for-rumarin"
+ }
+]
